@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django stuff:
+*.log
+*.pot
+*.pyc
+*.pyo
+*.db
+*.sqlite3
+
+# Media and static files
+/media
+/staticfiles
+/static/
+
+# Local environment
+.env
+.env.*
+*.env
+*.local
+*.secret
+
+# VSCode and IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Migrations
+**/migrations/
+!**/migrations/__init__.py
+
+# Test and coverage
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.cache/
+coverage.xml
+
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Database
+*.pgsql
+*.mysql
+*.db
+*.sqlite3
+
+# Tenant schemas (if dumped)
+tenants_backups/
+tenants_exports/
+
+# Node (if using npm/yarn for static)
+node_modules/
+npm-debug.log
+yarn-error.log
