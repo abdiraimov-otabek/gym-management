@@ -1,6 +1,5 @@
 from django.db import models
 from django.contrib.auth.models import User
-from django import forms
 
 
 class Measurements(models.Model):
@@ -16,6 +15,9 @@ class Measurements(models.Model):
     calf = models.DecimalField(max_digits=5, decimal_places=2)
     bmi = models.DecimalField(max_digits=4, decimal_places=2)
     date_recorded = models.DateField(null=True, blank=True)
-    
+
     class Meta:
-        db_table = 'measurements'
+        db_table = "measurements"
+
+    def __str__(self):
+        return f"{self.user.username} - {self.date_recorded}"
